@@ -1,5 +1,5 @@
 <?php
-//Projet site-mvc
+//Projet Gestion Film
 //fichier : modele/DAO.test.php
 //Rôle : test de la classe DAO.class.php
 ?>
