@@ -35,20 +35,8 @@
     <br>
     <h1>Test des setters et getters</h1>
     <?php
-    $test_film->setIdFilm(1);
-    $test_film->setTitreFilm('Test des setter');
-    $test_film->setDureeFilm('3h');
-    $test_film->setAnneeSortieFilm('1726');
-    $test_film->setBudgetFilm('836 millions');
-    $test_film->setFilmAvantFilm('Test des setter');
-    $test_film->setScenaristeFilm('plus james cameron');
-    $test_film->setRealisateurFilm('Plus james cameron');
-    $test_film->setGenreFilm('Genre different');
-    $test_film->setLangueFilm('Changement de langue');
-    $test_film->setTypeContenuFilm("Changement");
-    $test_film->setSynospisFilm('Changement du synospis');
-    $test_film->setAfficheFilm("Changement de l'url");
-    $test_film->setAvisFilm("Changement de l'avis");
+    $test_genre->setIdgenre(1);
+    $test_genre->setLibelleGenre('Test des setter');
 
-    echo $test_film->toString();
+    echo $test_genre->toString();
     ?>
