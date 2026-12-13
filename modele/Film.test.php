@@ -1,7 +1,7 @@
 <?php
 // Projet gestion film
 // fichier : modele/Film.test.php
-// Rôle : test de la classe DAO.class.php
+// Rôle : test de la classe Film.class.php
 ?>
 
 <!DOCTYPE html>
