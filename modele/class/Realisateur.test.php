@@ -34,11 +34,11 @@
     <br>
     <h1>Test des setters et getters</h1>
     <?php
-    $test_realisateur->setIdRealisateur(1);
-    $test_realisateur->setNomRealisateur('Test des setter');
-    $test_realisateur->setPrenomRealisateur('Test des setter');
-    $test_realisateur->setDateNaissanceRealisateur('2026-12-17');
-    $test_realisateur->setPaysNaissanceRealisateur('Test des setter');
+    $test_realisateur->setIdPersonne(1);
+    $test_realisateur->setNomPersonne('Test des setter');
+    $test_realisateur->setPrenomPersonne('Test des setter');
+    $test_realisateur->setDateNaissancePersonne('2026-12-17');
+    $test_realisateur->setPaysNaissancePersonne('Test des setter');
     $test_realisateur->setNombreContenuRealisateur(8);
 
     echo $test_realisateur->toString();
