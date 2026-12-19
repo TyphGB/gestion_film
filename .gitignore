@@ -1,2 +1,5 @@
 # Enleve le fichier de connexion de la base de données
 /modele/parametre.php
+
+# Enleve les test des classes métier car inutile
+#/modele/test
